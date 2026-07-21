@@ -10956,8 +10956,8 @@ __metadata:
   linkType: hard
 
 "engine.io@npm:~6.4.1":
-  version: 6.4.1
-  resolution: "engine.io@npm:6.4.1"
+  version: 6.4.2
+  resolution: "engine.io@npm:6.4.2"
   dependencies:
     "@types/cookie": "npm:^0.4.1"
     "@types/cors": "npm:^2.8.12"
@@ -10969,7 +10969,7 @@ __metadata:
     debug: "npm:~4.3.1"
     engine.io-parser: "npm:~5.0.3"
     ws: "npm:~8.11.0"
-  checksum: 10/0e86bde93374a51419d5ff83a761d35a49f496ceb91a46b60f7471631c309efcd37e23bfb5863d59c62f4def6da1603399acf2ed78bc89375caeb8fa62ed0e9f
+  checksum: 10/70b1c16d5118c12f4d9ce39094d0165f8dba973853229fc90cb58a21958c17a3d65a8ff273c05d6fccadca61834366c7a482c08af24fdecae13baf59a1d8c095
   languageName: node
   linkType: hard
 
