@@ -43,7 +43,7 @@
     "@types/lodash": "^4.14.180",
     "@types/node": "^12.7.11",
     "concurrently": "^8.2.2",
-    "nx": "^19.0.8",
+    "nx": "^22.7.2",
     "nx-cloud": "^19.0.0",
     "ts-node": "^8.4.1",
     "tsc-alias": "^1.8.8",
